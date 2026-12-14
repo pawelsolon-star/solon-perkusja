@@ -107,6 +107,7 @@ form.addEventListener('submit', async (event) => {
     });
     if (!response.ok) throw new Error('Błąd serwera');
     form.reset();
+    window.location.href = '/dziekujemy.html';
     setStatus(MSG.ok, 'ok');
   } catch (error) {
     setStatus(MSG.err, 'err');
